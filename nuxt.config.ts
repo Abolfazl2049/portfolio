@@ -101,6 +101,7 @@ export default defineNuxtConfig({
   } as any,
 
   image: {
+    provider: "none",
     quality: 80,
     domains: [],
     screens: {
@@ -111,7 +112,7 @@ export default defineNuxtConfig({
       xl: 1280,
       "2xl": 1536
     },
-    formats: ["webp", "jpg"]
+    formats: ["webp", "jpg", "png"]
   },
   typescript: {
     shim: false,
